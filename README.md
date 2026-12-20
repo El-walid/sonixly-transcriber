@@ -22,10 +22,10 @@ Sonixly is a blazing-fast, GPU-accelerated local audio transcriber built with Py
 Set Up the Virtual Environment:
 
 ```bash
-   python3 -m venv whisper-env
-   source whisper-env/bin/activate
-   pip install fastapi uvicorn python-multipart faster-whisper
-   Run the Server:
+python3 -m venv whisper-env
+source whisper-env/bin/activate
+pip install fastapi uvicorn python-multipart faster-whisper
+Run the Server:
 ````
 ```bash
 uvicorn main:app
