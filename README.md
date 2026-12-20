@@ -29,6 +29,7 @@ Run the Server:
 
 Bash
 uvicorn main:app
+
 Navigate to http://localhost:8000 in your browser.
 
 
